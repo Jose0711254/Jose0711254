@@ -32,8 +32,6 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux" alt="Herramientas" />
 </p>
 
-> *(Nota: Si aún no usas alguna tecnología como PHP o Linux, simplemente borra su nombre de la URL de arriba, por ejemplo: `i=html,css,js,java`)*
-
 ---
 
 ### 📂 Proyectos Destacados de Clase
