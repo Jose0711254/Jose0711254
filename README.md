@@ -57,8 +57,9 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 ### 📊 Mis Estadísticas en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jose0711254&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose0711254&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jose0711254&show_icons=true&theme=tokyonight&hide_border=true" 
+alt="Estadísticas de GitHub" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose0711254&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"     alt="Lenguajes más usados" />
 </div>
 
 ---
@@ -69,9 +70,7 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
   <a href="mailto:reygonzalezjosito@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-<p align="left">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/jos%C3%A9-luis-rey-gonz%C3%A1lez-2231693b6/" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/in/jos%C3%A9-luis-rey-gonz%C3%A1lez-2231693b6/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
