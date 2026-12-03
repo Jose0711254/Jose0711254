@@ -70,3 +70,8 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/jos%C3%A9-luis-rey-gonz%C3%A1lez-2231693b6/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
