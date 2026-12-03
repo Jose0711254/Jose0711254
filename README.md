@@ -64,7 +64,7 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ### 📫 ¿Conectamos?
 
-<p align="left">
+<p align="center">
   <a href="mailto:reygonzalezjosito@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="48" height="48" /></a>
   <a href="https://www.linkedin.com/in/jos%C3%A9-luis-rey-gonz%C3%A1lez-2231693b6/" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48" height="48" /></a>
 </p>
