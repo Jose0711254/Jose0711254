@@ -56,8 +56,10 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ### 📊 Mis Estadísticas en GitHub
 
+### 📊 Mis Estadísticas en GitHub
+
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose0711254&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img height="165em" src="https://vercel.app" alt="Lenguajes más usados" />
 </div>
 
 ---
