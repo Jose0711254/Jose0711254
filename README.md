@@ -54,11 +54,14 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ---
 
-### 📊 Mis Estadísticas en GitHub
+### 📊 Lenguajes más usados
 
-<div align="center">
-  <img height="165em" src="https://vercel.app" alt="Lenguajes más usados" />
-</div>
+| Lenguaje | Uso | Porcentaje |
+| :--- | :--- | :---: |
+| ![HTML5](https://shields.io) | `██████████░░░░░░░░░░` | **50%** |
+| ![CSS3](https://shields.io) | `███████░░░░░░░░░░░░░` | **35%** |
+| ![JavaScript](https://shields.io) | `██░░░░░░░░░░░░░░░░░░` | **10%** |
+| ![PHP](https://shields.io) | `█░░░░░░░░░░░░░░░░░░░` | **5%** |
 
 
 ---
