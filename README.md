@@ -56,16 +56,20 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
  ### 📊 Lenguajes más usados
 
-### 📊 Lenguajes más usados
-
 <div align="center">
 
-| Lenguaje | Distribución | Porcentaje |
-| :--- | :--- | :---: |
-| ![HTML5](https://shields.io) | ![45%](https://shields.io)![55%](https://shields.io) | **45%** |
-| ![CSS3](https://shields.io) | ![30%](https://shields.io)![70%](https://shields.io) | **30%** |
-| ![JavaScript](https://shields.io) | ![15%](https://shields.io)![85%](https://shields.io) | **15%** |
-| ![PHP](https://shields.io) | ![10%](https://shields.io)![90%](https://shields.io) | **10%** |
+<!-- Barra horizontal multicolor -->
+<p>
+  <img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" />
+</p>
+
+<!-- Etiquetas con los porcentajes -->
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
 
 </div>
 
