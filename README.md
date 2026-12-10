@@ -54,25 +54,12 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ---
 
- ### 📊 Lenguajes más usados
+### 📊 Mis Estadísticas en GitHub
 
 <div align="center">
-
-<!-- Barra horizontal multicolor -->
-<p>
-  <img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" /><img src="https://shields.io" height="14" />
-</p>
-
-<!-- Etiquetas con los porcentajes -->
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
-
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jose0711254&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose0711254&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 </div>
-
 
 ---
 
