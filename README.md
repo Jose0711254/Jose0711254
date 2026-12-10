@@ -54,14 +54,32 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ---
 
-### 📊 Lenguajes más usados
+<svg width="450" height="165" viewBox="0 0 450 165" fill="none" xmlns="http://w3.org">
+  <rect width="450" height="165" rx="8" fill="#1a1b27" stroke="#2f334d" stroke-width="1"/>
+  
+  <text x="25" y="36" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700">
+    Lenguajes más usados
+  </text>
 
-| Lenguaje | Uso | Porcentaje |
-| :--- | :--- | :---: |
-| ![HTML5](https://shields.io) | `██████████░░░░░░░░░░` | **50%** |
-| ![CSS3](https://shields.io) | `███████░░░░░░░░░░░░░` | **35%** |
-| ![JavaScript](https://shields.io) | `██░░░░░░░░░░░░░░░░░░` | **10%** |
-| ![PHP](https://shields.io) | `█░░░░░░░░░░░░░░░░░░░` | **5%** |
+  <mask id="bar-mask">
+    <rect x="25" y="54" width="400" height="10" rx="5" fill="white"/>
+  </mask>
+  <g mask="url(#bar-mask)">
+    <rect x="25" y="54" width="180" height="10" fill="#e34c26"/> <rect x="205" y="54" width="120" height="10" fill="#563d7c"/> <rect x="325" y="54" width="60" height="10" fill="#f1e05a"/> <rect x="385" y="54" width="40" height="10" fill="#4F5D95"/> </g>
+
+  <circle cx="32" cy="92" r="5" fill="#e34c26"/>
+  <text x="45" y="96" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600">HTML5 45%</text>
+
+  <circle cx="32" cy="122" r="5" fill="#563d7c"/>
+  <text x="45" y="126" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600">CSS3 30%</text>
+
+  <circle cx="235" cy="92" r="5" fill="#f1e05a"/>
+  <text x="248" y="96" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600">JavaScript 15%</text>
+
+  <circle cx="235" cy="122" r="5" fill="#4F5D95"/>
+  <text x="248" y="126" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="600">PHP 10%</text>
+</svg>
+
 
 
 ---
