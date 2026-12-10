@@ -56,11 +56,10 @@ Aquí tienes las herramientas y lenguajes con los que trabajo día a día:
 
 ### 📊 Mis Estadísticas en GitHub
 
-### 📊 Mis Estadísticas en GitHub
-
 <div align="center">
   <img height="165em" src="https://vercel.app" alt="Lenguajes más usados" />
 </div>
+
 
 ---
 
